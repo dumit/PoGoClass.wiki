@@ -1,6 +1,6 @@
 # Just approved! small seminar on Pokémon GO in Winter! 
-# Wed 4:40-6:30pm CRN: 25886 (2 units)
-# Professor Joseph Dumit
+## Wed 4:40-6:30pm CRN: 25886 (2 units)
+## Professor Joseph Dumit
 
 Hi there, I’m biomarx, you may have seen me on my blue bike during raid trains, a professor of Science & Technology Studies and Anthropology. I study how science, technology, media and medicine change. I’ve been [studying and writing about gaming practices including a small article on hacking Pokémon GO](https://docs.google.com/document/d/1j4mdwN1wgxrudnvLF8HK8vgd74Ac0l9owIIViLjVKUc/edit#heading=h.e6xed3mslsq0) and for a while now. https://dumit.net/joe
 
